@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StopScroll</string>
+    <string name="service_label">StopScroll – bloqueur de Reels et Shorts</string>
+    <string name="service_description">Quand un Reel Instagram ou un Short YouTube s\'ouvre, StopScroll appuie sur Retour à ta place. Le service ne lit que les écrans d\'Instagram et de YouTube et n\'envoie aucune donnée.</string>
+</resources>
