@@ -21,3 +21,10 @@ jobs:
         with:
           name: StopScroll-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Vérifier l'APK
+        run: |
+          BT=$ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | sort -V | tail -1)
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          $BT/apksigner verify --verbose $APK
+          $BT/aapt2 dump badging $APK
+          $BT/aapt2 dump xmltree --file AndroidManifest.xml $APK
